@@ -3,8 +3,8 @@
   "name": "ETMO Decode 2030 Bilingual Taiwan",
   "version": "1.0.0",
   "minAppVersion": "1.0.0",
-  "description": "Bilingual vocabulary and etymology decoding tool for Obsidian.",
+  "description": "Decode bilingual vocabulary and etymology connections for Taiwan 2030.",
   "author": "Daniel Yang",
-  "authorUrl": "https://github.com/danielenglish19960118",
+  "authorUrl": "https://linguistics3722.blogspot.com/",
   "isDesktopOnly": false
 }
